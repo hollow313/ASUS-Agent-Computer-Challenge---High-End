@@ -2,11 +2,12 @@
 
 > **Ce que ce document est, et ce qu'il n'est pas.** Les chiffres viennent d'une instance privée de
 > production, pas d'un run que vous pouvez refaire : le JSON est publié
-> ([`production/serie-2026.json`](production/serie-2026.json)), l'archive des briefings reste privée, et
-> **un seul briefing est reproduit intégralement** plus bas, le 25 novembre. Tout le reste est déclaratif.
+> ([`production/serie-2026.json`](production/serie-2026.json)), et **cinq briefings sont reproduits
+> intégralement** dans [`production/briefings/`](production/briefings/) — du 28 septembre au 25 novembre.
+> Les 45 autres restent déclaratifs.
 > Les runs reproductibles, eux, sont dans [`docs/runs/`](runs/) : trois exécutions du 25 novembre 2026,
-> avec leur journal et leur livrable. Un jury doit lire cette page comme une déclaration vérifiable sur un
-> point (le JSON) et non sur cinquante.
+> avec leur journal et leur livrable. Un jury doit lire cette page comme une déclaration vérifiable sur six
+> points (le JSON et cinq livrables) et non sur cinquante.
 
 Ce document ne décrit pas une démonstration : il publie les chiffres d'une **instance en production**,
 celle qui tourne tous les jours sur une machine personnelle depuis septembre 2026, et dont ce dépôt est
@@ -107,37 +108,16 @@ tableau sur toute archive au même format.
 - **Une qualité constante** : les briefings sont inégaux, certains jours sont plus riches que d'autres
   (8 à 13 items selon l'actualité). C'est une production, pas un banc d'essai.
 
-## 5. Un briefing complet, tel que livré le 25 novembre 2026
+## 5. Cinq briefings complets, tels que livrés
 
-```markdown
-## 🛡️ VEILLE CYBER : mardi 24 novembre 2026
-
-🔴 **URGENT**
-• **Google Chrome** : CERT-FR : vulnérabilité permettant une exécution de code arbitraire à distance et un contournement de la politique de sécurité. À patcher en priorité sur les parc navigateurs. [Lien](https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1608/)
-• **Produits Elastic** : CERT-FR : multiples failles dont du RCE à distance et de l'élévation de privilèges ; critique si votre SIEM/ELK est exposé ou ingère des données non fiables. [Lien](https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1614/)
-
-🟠 **MENACES & INCIDENTS**
-• **AAAEP : 585 000 personnes potentiellement exposées** : Zataz : revendication par BlackHatSect0r, données psychotechniques et appels exposés. Secteur santé/formation, cible typique d'extorsion. [Lien](https://www.zataz.com/cyberattaque-contre-aaaep-585-000-personnes-exposees/)
-• **Cyberespionnage en Bulgarie : 62 millions de pages volées** : Zataz : cinq ans d'intrusion révélés, cas d'école de persistance longue durée non détectée. [Lien](https://www.zataz.com/cyberespionnage-en-bulgarie-62-millions-de-pages-volees/)
-
-🟡 **VULNÉRABILITÉS NOTABLES**
-• **Postfix** : DoS à distance, atteinte à la confidentialité : CERTFR-2026-AVI-1610. [Lien](https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1610/)
-• **Laravel** : contournement de la politique de sécurité : CERTFR-2026-AVI-1609. [Lien](https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1609/)
-• **OpenSSL / F5 / Traefik** : DoS à distance, atteinte à la confidentialité : CERTFR-2026-AVI-1613, 1612, 1611. [Lien](https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1613/)
-• **Bulletin d'actualité CERTFR-2026-ACT-049** : synthèse des vulnérabilités significatives de la semaine passée. [Lien](https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-049/)
-
-📰 **ACTUALITÉS & RÉGLEMENTAIRE**
-• **BlackHatSect0r : une IA offensive à louer pour 500 €** : Zataz : le groupe, déjà derrière des attaques revendiquées contre des sociétés françaises (dont AAAEP), commercialise désormais son outillage. Signal fort de la démocratisation de l'IA offensive à bas coût : la barrière d'entrée pour un attaquant débutant s'effondre, ce qui élargit le spectre des acteurs à modéliser en threat intel. [Lien](https://www.zataz.com/blackhat-sector-une-ia-offensive-a-louer-pour-500-e/)
-• **BlackHatSect0r : phishing bancaire, extorsion et destruction de sauvegardes** : Zataz : le mode opératoire combine hameçonnage, chantage et sabotage des backups, avec des interfaces industrielles exposées dans le viseur. La destruction préalable des sauvegardes est le point critique : elle transforme un incident en crise de restauration, d'où l'intérêt de sauvegardes hors ligne et immuables. [Lien](https://www.zataz.com/blackhatsect0r-phishing-bancaire-extorsion-et-industrie/)
-• **Courtiers en or piratés, dix mises en examen** : Zataz : trois courtiers en métaux précieux compromis, clients rappelés par de faux policiers. Le rebond téléphonique après fuite de données devient un standard de la fraude au virement : la donnée volée sert moins à l'intrusion qu'à la ingénierie sociale ciblée. [Lien](https://www.zataz.com/courtiers-en-or-pirates-dix-personnes-mises-en-examen/)
-• **Cleverbridge confirme un vol de données bancaires** : Zataz : notification détaillant numéros de cartes, dates et CVV. Un prestataire de paiement qui stocke le CVV, c'est une non-conformité PCI-DSS lourde de conséquences : à surveiller côté tiers de nos propres chaînes d'approvisionnement. [Lien](https://www.zataz.com/cleverbridge-confirme-un-vol-de-donnees-bancaires/)
-
-✅ **PRIORITÉS DU JOUR** : patch Chrome et Elastic aujourd'hui (RCE confirmé), puis vérifier l'exposition externe de Traefik et OpenSSL. Contrôler au passage l'état et l'immuabilité des sauvegardes face au mode opératoire destructeur de BlackHatSect0r.
-```
+Les cinq livrables sont reproduits **intégralement** dans
+[`production/briefings/`](production/briefings/) : le 28 septembre, le 15 octobre, le 4 novembre,
+le 18 novembre et le 25 novembre 2026. Aucun n'a été réécrit pour le concours ; ils gardent leur
+ponctuation et leurs rubriques d'origine.
 
 ---
 
-*Cette page décrit 50 runs, dont 1 briefing publié en entier et 3 runs publiés dans `docs/runs/`. Le reste
+*Cette page décrit 50 runs, dont 5 briefings publiés en entier et 3 runs publiés dans `docs/runs/`. Le reste
 n'est pas vérifiable par un tiers, et c'est écrit ici plutôt que découvert ailleurs.*
 
 *Cette série est proposée comme preuve de durée, en complément des runs reproductibles du dépôt. Elle
