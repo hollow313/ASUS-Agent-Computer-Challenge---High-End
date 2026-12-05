@@ -19,7 +19,7 @@ holds both logs and the command; the 20-second video is
 ![build](https://github.com/hollow313/ASUS-Agent-Computer-Challenge---High-End/actions/workflows/docker-build.yml/badge.svg)
 ![python](https://img.shields.io/badge/python-3.10%2B-3b7ddd)
 ![dependencies](https://img.shields.io/badge/dependencies-none-2ea043)
-![tests](https://img.shields.io/badge/tests-89%20passing-2ea043)
+![tests](https://img.shields.io/badge/tests-92%20passing-2ea043)
 ![licence](https://img.shields.io/badge/licence-MIT-6e7681)
 
 *Since the entry was submitted on the contest site, the project has gained features it did not have then:
@@ -55,7 +55,7 @@ One command, one output, one page: that is all there is to remember.
 ```bash
 git clone https://github.com/hollow313/ASUS-Agent-Computer-Challenge---High-End
 cd ASUS-Agent-Computer-Challenge---High-End
-make jury-check     # 89 tests, nine scenarios, cassettes, doctor, 32 GB sizing
+make jury-check     # 92 tests, nine scenarios, cassettes, doctor, 32 GB sizing
 ```
 
 Then, if you want to watch the agent work, with no key and no network:
@@ -395,7 +395,7 @@ prove the quality of the analysis: that is an 8B model on the GTX 1060 3 GB.
 ## Build, test, extend
 
 ```bash
-python3 -m unittest discover -s tests     # 89 tests
+python3 -m unittest discover -s tests     # 92 tests
 python3 -m agentdemo validate             # cassettes against real tools
 python3 -m agentdemo doctor               # installation checks
 python3 -m agentdemo fit --vram 32        # memory sizing

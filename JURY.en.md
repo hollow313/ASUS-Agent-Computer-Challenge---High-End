@@ -16,7 +16,7 @@ git clone https://github.com/hollow313/ASUS-Agent-Computer-Challenge---High-End 
 make jury-check
 ```
 
-It chains the 89 tests, the nine scenarios, cassette validation against the real tools, the installation
+It chains the 92 tests, the nine scenarios, cassette validation against the real tools, the installation
 diagnostic and the memory sizing, then writes its summary into
 [`docs/JURY-CHECK.md`](docs/JURY-CHECK.md). Details of what is demonstrated are in
 [`docs/SCENARIOS.md`](docs/SCENARIOS.md), dated measurements in [`docs/mesures/`](docs/mesures) and real

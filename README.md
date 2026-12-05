@@ -19,7 +19,7 @@ contient les deux journaux et la commande ; la vidéo de 20 secondes est
 ![build](https://github.com/hollow313/ASUS-Agent-Computer-Challenge---High-End/actions/workflows/docker-build.yml/badge.svg)
 ![python](https://img.shields.io/badge/python-3.10%2B-3b7ddd)
 ![dependencies](https://img.shields.io/badge/dependencies-none-2ea043)
-![tests](https://img.shields.io/badge/tests-89%20passing-2ea043)
+![tests](https://img.shields.io/badge/tests-92%20passing-2ea043)
 ![licence](https://img.shields.io/badge/licence-MIT-6e7681)
 
 *Depuis le dépôt de la candidature sur le site du concours, le projet a reçu des fonctions qui n'y
@@ -55,7 +55,7 @@ Une commande, une sortie, une page : c'est tout ce qu'il y a à retenir.
 ```bash
 git clone https://github.com/hollow313/ASUS-Agent-Computer-Challenge---High-End
 cd ASUS-Agent-Computer-Challenge---High-End
-make jury-check     # 89 tests, neuf scénarios, cassettes, diagnostic, fit 32 Go
+make jury-check     # 92 tests, neuf scénarios, cassettes, diagnostic, fit 32 Go
 ```
 
 Puis, si vous voulez voir l'agent travailler, sans clé et sans réseau :
@@ -408,7 +408,7 @@ milliards sur 3 Go.
 ## Construire, tester, étendre
 
 ```bash
-python3 -m unittest discover -s tests     # 89 tests
+python3 -m unittest discover -s tests     # 92 tests
 python3 -m agentdemo validate             # cassettes contre outils réels
 python3 -m agentdemo doctor               # contrôles d'installation
 python3 -m agentdemo fit --vram 32        # dimensionnement mémoire
