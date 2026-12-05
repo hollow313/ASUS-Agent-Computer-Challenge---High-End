@@ -8,6 +8,8 @@ when the process was killed mid-run.
 
 [Watch the presentation](https://youtu.be/YlB1xpPlTnA) · **▶ [Crash and resume, 20 s](docs/video/vigie-crash-resume.mp4)** · [30-second demo](#in-thirty-seconds) · [The numbers](#the-measured-numbers) · [The limits](#limits-we-accept)
 
+**No Git?** [The v1.1 archive](https://github.com/hollow313/ASUS-Agent-Computer-Challenge---High-End/releases/tag/v1.1): the repository as of 5 December, its SHA-256 and both videos.
+
 **Twenty minutes to spare?** [`JURY.en.md`](JURY.en.md), every claim points to a file or a
 command. This README is the long version.
 
